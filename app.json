@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "rn_movieapp",
-    "slug": "rn_movieapp",
+    "name": "rn_todoapp",
+    "slug": "rn_todoapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "rnmovieapp",
+    "scheme": "rntodoapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
